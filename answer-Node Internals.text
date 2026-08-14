@@ -1,0 +1,11 @@
+1-What is the Node.js Thread Pool and How to Set the Thread Pool Size? 
+answer = defulte size 4 core
+
+2- How Does Node.js Handle Blocking and Non-Blocking Code Execution?
+answer =  ال  non-Blocking  بتقوم بعتاه لل  libuv وتكمل بقيت الكود  
+ Blocking-code  الكود بيق  لحد م يخلص بيروح برده لل  libuv  
+ والمسؤول عن ده هوا ال  threadpool 
+
+ 3-What is Libuv and What Role Does It Play in Node.js?
+ answer = 
+  بتهندل عمليات ال fs  و ال   عمليات المعالج
